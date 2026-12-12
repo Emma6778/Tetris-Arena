@@ -1,0 +1,20 @@
+{
+  "name": "tetris-arena",
+  "version": "1.0.0",
+  "private": true,
+  "description": "俄罗斯方块联机对战",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "start:handin": "PORT=3001 TETRIS_DATA_DIR=./data-handin node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node tests/match-test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}

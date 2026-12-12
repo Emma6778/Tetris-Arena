@@ -1,0 +1,26 @@
+# 依赖
+node_modules/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+
+# 工具与截图目录
+.trae/
+.screenshots/
+
+# 运行时数据（用户存档由服务启动时自动创建）
+data/
+data-handin/
+
+# 日志
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 环境变量
+.env
+.env.local
+.env.*.local
