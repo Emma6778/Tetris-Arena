@@ -1,4 +1,10 @@
-# 依赖
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 依赖（Node 依赖目录仅本地留存，项目已迁移到 Python）
 node_modules/
 
 # 系统与编辑器文件
@@ -9,9 +15,10 @@ Thumbs.db
 .trae/
 .screenshots/
 
-# 运行时数据（用户存档由服务启动时自动创建）
+# 运行时数据（用户存档写入 DATA_DIR，默认 data/）
 data/
 data-handin/
+*.tmp
 
 # 日志
 *.log
